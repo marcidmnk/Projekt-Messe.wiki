@@ -1,1 +1,1 @@
-(C) messe version 03 - Ein Produkt der messe GmbH
+(C) messe version 04 - Ein Produkt der messe GmbH
